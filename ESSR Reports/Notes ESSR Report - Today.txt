@@ -1,6 +1,6 @@
-11/25/2026______________________________________________________________________________
+11/26/2026______________________________________________________________________________
 
-Note: The information below reflects activity reported for 11/24 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 11/25 and is based on data from the previous reporting day.
 
 Data Team Known Issues (Expected 0 sends):
  New_GLO_LFC_Milestone-Rewards_Expiration_ALM (Expected behavior)
@@ -11,15 +11,15 @@ Data Team Known Issues (Expected 0 sends):
  GLO_LFC_Campaign_A_NextStay10k_20k_Book_20262649_20260518 (0 sends consistent with the recent historical trend)
 
 Delays - Check using query (0 in the table):
- GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 9,764)
- GLO_LFC_Campaign_B_NextStay_10k_20kBkg_20262649_20260616 (Real Number 36)
- GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 10,963)
- GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 8,407)
- GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 6,166)
- GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 6,022)
- GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 164)
- GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 3,438)
- GLO_LFC_Nurture_Tier_Maintain (Real Number 550)
+GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 10,556)
+GLO_LFC_Campaign_B_NextStay_10k_20kBkg_20262649_20260616 (Real Number 19)
+GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 12,185)
+GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 10,751)
+GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 6,309)
+GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 5,657)
+GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 155)
+GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 3,863)
+GLO_LFC_Nurture_Tier_Maintain (Real Number 633)
 
 0s to Review:
 
@@ -33,8 +33,8 @@ Spikes:
 Additional Notes:
 No representative anomalies were identified after reviewing the current values against the 22-day historical trends and known transactional behavior.
 
-11/25/2026______________________________________________________________________________
+11/26/2026______________________________________________________________________________
  
-Note: The information below reflects activity reported for 11/24 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 11/25 and is based on data from the previous reporting day.
  
 Errors / Zeros / Drops / Spikes: None
