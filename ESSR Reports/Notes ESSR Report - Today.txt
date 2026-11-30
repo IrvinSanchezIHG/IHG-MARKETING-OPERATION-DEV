@@ -10,15 +10,15 @@ NEW_GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A1_20250408 (Expected behavior)
 GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A2_20250415 (Expected behavior)
 
 Delays - Check using query (0 in the table):
-GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 10,405)
-GLO_LFC_Campaign_B_NextStay_10k_20kBkg_20262649_20260616 (Real Number 18)
-GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 9,329)
-GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 4,879)
-GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 6,278)
-GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 6,761)
-GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 154)
-GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,462)
-GLO_LFC_Nurture_Tier_Maintain (Real Number 420)
+GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 9,756)
+GLO_LFC_Campaign_B_NextStay_10k_20kBkg_20262649_20260616 (Real Number 4)
+GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 7,649)
+GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,003)
+GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 6,016)
+GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 6,033)
+GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 187)
+GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,275)
+GLO_LFC_Nurture_Tier_Maintain (Real Number 459)
 
 0s to Review:
 
