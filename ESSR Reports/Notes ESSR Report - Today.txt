@@ -1,6 +1,6 @@
-11/27/2026______________________________________________________________________________
+11/30/2026______________________________________________________________________________
 
-Note: The information below reflects activity reported for 11/26 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 11/27, 11/28, 11/29 and is based on data from the previous reporting day.
 
 Data Team Known Issues (Expected 0 sends):
 New_GLO_LFC_Milestone-Rewards_Expiration_ALM (Expected behavior)
@@ -32,8 +32,8 @@ Spikes:
 Additional Notes:
 No representative anomalies were identified after reviewing the current values against the 22-day historical trends and known transactional behavior.
 
-11/27/2026______________________________________________________________________________
+11/30/2026______________________________________________________________________________
  
-Note: The information below reflects activity reported for 11/26 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 11/27, 11/28, 11/29 and is based on data from the previous reporting day.
  
 Errors / Zeros / Drops / Spikes: None
