@@ -4013,7 +4013,7 @@ GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 6,016)
 GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 6,033)
 GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 187)
 GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,275)
-GLO_LFC_Nurture_Tier_Maintain (Real Number 459)s
+GLO_LFC_Nurture_Tier_Maintain (Real Number 459)
 
 0s to Review:
 
