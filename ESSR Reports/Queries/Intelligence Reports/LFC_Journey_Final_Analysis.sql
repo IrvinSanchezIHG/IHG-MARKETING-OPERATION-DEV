@@ -581,10 +581,6 @@ WHERE
             ,'GLO_LFC_Campaign_B_NextStay_10k_20kCompB_20262649_20260626'
             ,'GLO_LFC_PtsReinstateL25_20262787_20260618'
             ,'GLO_LFC_PtsReinstateM25_20262787_20260618'
-            ,'GLO_LFC_MR100NightsReg_20262702_20260624'
-            ,'GLO_LFC_MR100NightsBook_20262702_20260706'
-            ,'GLO_LFC_MR100NightsReg_20262702_20260624_Push'
-            ,'GLO_LFC_MR100NightsRegRem_20262702_20260702'
             ,'GLO_LFC_Campaign_C_NextStay_10k_20k_Bkg_20262649_20260613'
             ,'GLO_LFC_Campaign_C_NextStay10k_20k_RegRem_20262649_20260521'
             ,'DC_FINAL_IHG_RS_LFC_NEWLY_ELITE_SILVER'
@@ -600,7 +596,8 @@ WHERE
             ,'GLO_LFC_PCSRP26L_20262701_20260518_A3'
             ,'LIVE_GLO_LFC_UK_Cobrand_Day10_A1_20262554_20261026'
             ,'LIVE_GLO_LFC_UK_Cobrand_Day40_A1_20262554_20261026'
-
+            ,'GLO_LFC_PCSRP26K_20263006_20261201'
+            ,'GLO_LFC_PCSRP26L_20263006_20261201'
         )
     ))
     
