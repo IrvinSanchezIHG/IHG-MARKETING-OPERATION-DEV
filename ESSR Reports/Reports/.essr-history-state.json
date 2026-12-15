@@ -46,5 +46,17 @@
       "sha": "1c0669dd707e",
       "text": "### 12/14/2026\n\nNote: The information below reflects activity reported for 12/13 and is based on data from the previous reporting day.\n\n**Errors / Zeros / Drops / Spikes: None**"
     }
+  },
+  "12/15/2026": {
+    "today": {
+      "version": 1,
+      "sha": "fa033e032dbb",
+      "text": "### 12/15/2026\n\nNote: The information below reflects activity reported for 12/14 and is based on data from the previous reporting day.\n\n### Data Team Known Issues (Expected 0 sends):\n\nNew_GLO_LFC_Milestone-Rewards_Expiration_ALM (Expected behavior)  \nMCP Abandoned Cart Omni-Channel GLO_REV_AbandonCart_A1_SubjectC (Expected behavior)  \nDigitalCheckIn_PROD (Previously confirmed by Kamaria; pause end date not yet verified)  \nNEW_GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A1_20250408 (Expected behavior)  \nGLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A2_20250415 (Expected behavior)\n\n### Delays - Check using query (0 in the table):\n\nGLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 10,534)  \nGLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 8,894)  \nGLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 6,052)  \nGLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 5,890)  \nGLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 5,822)  \nGLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 159)  \nGLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,785)  \nGLO_LFC_Nurture_Tier_Maintain (Real Number 1,083)\n\n### 0s to Review:\n\nNone requiring escalation.\n\n### Drops:\n\nNone requiring escalation. `GLO_LifeCycle_Lapsed_In_Offer_Registration` decreased from 9,360 to 4,755 (-49%); historical values include comparable lows, so this is treated as variability rather than a confirmed anomaly.\n\n### Spikes:\n\nNone requiring escalation. `Point_Expiration_30days_Prod` increased from 176,412 to 548,632, but Point Expiration is transactional and has documented periodic spikes.\n\n### Additional Notes:\n\nAll eight recurring Day 1 reporting zeros have verified positive send counts. Anniversary, Project Cupid (until its next weekly execution), and Milestone Rewards Reminder 87 remain outside additional routine monitoring."
+    },
+    "teams": {
+      "version": 1,
+      "sha": "6a13a262dcb7",
+      "text": "### 12/15/2026\n\nNote: The information below reflects activity reported for 12/14 and is based on data from the previous reporting day.\n\n**Errors / Zeros / Drops / Spikes: None**"
+    }
   }
 }
