@@ -34,5 +34,17 @@
       "sha": "b309ae18ee7d",
       "text": "### 12/11/2026\n\nNote: The information below reflects activity reported for **12/10** and is based on data from the previous reporting day.\n\n**Errors / Zeros / Drops / Spikes: None**\n\n### Additional Notes:\n\n- **Milestone Rewards Reminder 87:** Returned to 12,721 sends after 4 consecutive zero-send days. Continue monitoring.\n- **Anniversary 25YR Registration:** Recorded 129 sends, within its normal historical range.\n- **Project Cupid Push:** We'll continue monitoring and wait for the next scheduled execution at 4:30 PM."
     }
+  },
+  "12/14/2026": {
+    "today": {
+      "version": 1,
+      "sha": "b254db41c752",
+      "text": "### 12/14/2026\n\nNote: The information below reflects activity reported for 12/13 and is based on data from the previous reporting day.\n\n### Data Team Known Issues (Expected 0 sends):\n\nNew_GLO_LFC_Milestone-Rewards_Expiration_ALM (Expected behavior)  \nMCP Abandoned Cart Omni-Channel GLO_REV_AbandonCart_A1_SubjectC (Expected behavior)  \nDigitalCheckIn_PROD (Previously confirmed by Kamaria; pause end date not yet verified)  \nNEW_GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A1_20250408 (Expected behavior)  \nGLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A2_20250415 (Expected behavior)\n\n### Delays - Check using query (0 in the table):\n\nGLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 10,874)  \nGLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 7,132)  \nGLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 4,245)  \nGLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 6,253)  \nGLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 5,753)  \nGLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 150)  \nGLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,152)  \nGLO_LFC_Nurture_Tier_Maintain (Real Number 579)\n\n### 0s to Review:\n\nNone requiring escalation.\n\n### Drops:\n\nNone.\n\n### Spikes:\n\nNone.\n\n### Additional Notes:\n\nNo representative anomalies identified after reviewing the current sends against the 22-day historical trends and known transactional behavior.\n\nAnniversary 25YR Registration and Milestone Rewards Reminder 87 have been removed from additional monitoring. Project Cupid will be reviewed on its next scheduled weekly execution."
+    },
+    "teams": {
+      "version": 1,
+      "sha": "1c0669dd707e",
+      "text": "### 12/14/2026\n\nNote: The information below reflects activity reported for 12/13 and is based on data from the previous reporting day.\n\n**Errors / Zeros / Drops / Spikes: None**"
+    }
   }
 }
