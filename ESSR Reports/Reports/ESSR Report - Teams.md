@@ -1,9 +1,13 @@
-**12/16/2026**
+**12/17/2026**
 
-Note: The information below reflects activity reported for 12/15 and is based on data from the previous reporting day.
-
-**Errors / Drops / Spikes:** None requiring escalation
+Note: The information below reflects activity reported for 12/16 and is based on data from the previous reporting day.
 
 **0s to Review:**
 
-- `LIVE_GLO_LFC_UK_Cobrand_Day10_A1_20262554_20261026` - 0 sends after 4,484 the previous day. Source DE: `FINAL_LFC_EMEAA_CC_REVOLUT_NONCARDHOLDERS_DAY10`. 
+- **UK Cobrand Day10:** UK Cobrand Day10: Waiting for tmw execution
+
+**Errors / Spikes / Drops : None**
+
+**Additional Notes:**
+
+- **Project Orbit Welcome Journey:** Added to ESSR, with 1,334 WFA and 1,412 WFB sends (2,746 total).
