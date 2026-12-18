@@ -1,13 +1,10 @@
-**12/17/2026**
+**12/18/2026**
 
-Note: The information below reflects activity reported for 12/16 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 12/17 and is based on data from the previous reporting day.
 
-**0s to Review:**
-
-- **UK Cobrand Day10:** UK Cobrand Day10: Waiting for tmw execution
-
-**Errors / Spikes / Drops : None**
+**Errors / Spikes / Drops / Zeros : None**
 
 **Additional Notes:**
 
-- **Project Orbit Welcome Journey:** Added to ESSR, with 1,334 WFA and 1,412 WFB sends (2,746 total).
+- **Project Orbit Welcome Journey:** 5,000 sends on 12/17 (2,458 WFA / 2,542 WFB), up from 2,746 on its first sending day.
+- **UK Cobrand Day10:** Resumed sending with 3,682 after two consecutive zero days; zero-send review cleared.
