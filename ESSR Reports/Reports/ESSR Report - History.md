@@ -5095,7 +5095,7 @@ Note: The information below reflects activity reported for 12/16 and is based on
 
 - **Project Orbit Welcome Journey:** Added to ESSR, with 1,334 WFA and 1,412 WFB sends (2,746 total).
 
-### 12/18/2026
+### 12/18/2026 (v2)
 
 Note: The information below reflects activity reported for 12/17 and is based on data from the previous reporting day.
 
@@ -5114,7 +5114,8 @@ GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 11,333)
 GLO_LFC_Nurture_Tier_Maintain (Real Number 112)  
 GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 9,745)  
 GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,642)  
-GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)  
+GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)
+PreStay_prod (GLO_PRE_PreStay_GE_20260401_LIVE) (Real Number 62,713)  
 
 ### Additional correction (not a Day 1 zero):
 

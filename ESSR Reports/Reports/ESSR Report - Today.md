@@ -17,7 +17,8 @@ GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 11,333)
 GLO_LFC_Nurture_Tier_Maintain (Real Number 112)  
 GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 9,745)  
 GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,642)  
-GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)  
+GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)
+PreStay_prod (GLO_PRE_PreStay_GE_20260401_LIVE) (Real Number 62,713)  
 
 ### Additional correction (not a Day 1 zero):
 
