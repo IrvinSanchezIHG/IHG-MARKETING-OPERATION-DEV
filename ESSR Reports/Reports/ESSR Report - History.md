@@ -5095,15 +5095,17 @@ Note: The information below reflects activity reported for 12/16 and is based on
 
 - **Project Orbit Welcome Journey:** Added to ESSR, with 1,334 WFA and 1,412 WFB sends (2,746 total).
 
-### 12/18/2026 (v2)
+### 12/18/2026 (v3)
 
 Note: The information below reflects activity reported for 12/17 and is based on data from the previous reporting day.
 
 ### Data Team Known Issues (Expected 0 sends):
 
-- `GLO_LFC_1stStayOfferBook_1486100_USEN_PUSH`: Historical near-zero activity.
-- `GLO_LFC_2ndStayOffer10k20kBook_Japan_Push`: Historical intermittent zero activity.
-- Project Cupid Email and Push: Expected zeros between weekly executions.
+New_GLO_LFC_Milestone-Rewards_Expiration_ALM (Expected behavior)  
+MCP Abandoned Cart Omni-Channel GLO_REV_AbandonCart_A1_SubjectC (Expected behavior)  
+DigitalCheckIn_PROD (Previously confirmed by Kamaria; pause end date not yet verified)  
+NEW_GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A1_20250408 (Expected behavior)  
+GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A2_20250415 (Expected behavior)
 
 ### Delays - Check using query (0 in the table):
 
@@ -5114,33 +5116,38 @@ GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 11,333)
 GLO_LFC_Nurture_Tier_Maintain (Real Number 112)  
 GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 9,745)  
 GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,642)  
-GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)
-PreStay_prod (GLO_PRE_PreStay_GE_20260401_LIVE) (Real Number 62,713)  
-
-### Additional correction (not a Day 1 zero):
-
-- **PreStay GE:** The supplied query reports 62,713 sends for `GLO_PRE_PreStay_GE_20260401_LIVE`, while the export shows Day 1 = 0. **Mapping needs verification:** the 62,713 figure is far above the same message's historical 862–1,666 sends/day. The export also has a new `GLO_PRE_PreStay_GE_20261216_LIVE` message with 964 sends on 12/17. Do not overwrite the old GE row with 62,713 until the message mapping is confirmed.
+GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)  
+PreStay_prod (`GLO_PRE_PreStay_GE_20260401_LIVE`) (Real Number 62,713)
 
 ### 0s to Review:
 
-- **PreStay GE (`GLO_PRE_PreStay_GE_20260401_LIVE`):** Export shows 0 sends after 1,403 on 12/16. The supplied 62,713 correction appears inconsistent with this message's historical scale and needs message-level reconciliation.
+None remaining for PreStay GE after the supplied SFMC query correction. Message-level mapping to the new GE asset remains a separate verification item.
 
 ### Drops:
 
-- **PostStay Member (`GLO_POS_PostStay_Mbr_20260401_LIVE`):** 112,710 → 57,716 (-48.8%). Below the prior 21-day range; investigate send completeness or audience change.
-- **MCP Abandoned Cart:** Email 9,687 → 6,270 (-35.3%); Push 5,331 → 3,395 (-36.3%). Both declined again; check audience counts and report completeness.
-- **Nurture Tier Maintain:** Corrected sends 598 → 112 (-81.3%); low relative to recent history but a similar historical minimum of 79 exists. Monitor for persistence.
+- **PostStay Member (`GLO_POS_PostStay_Mbr_20260401_LIVE`):** 112,710 to 57,716 (-48.8%). Investigate send completeness or audience change.
+- **MCP Abandoned Cart:** Email 9,687 to 6,270 (-35.3%); Push 5,331 to 3,395 (-36.3%). Check audience and reporting completeness.
+- **Nurture Tier Maintain:** 598 to 112 (-81.3%). Monitor for persistence.
 
 ### Spikes:
 
-None requiring escalation. The prior CSU 14 Days increase has eased from 1,710 to 737, still above its earlier baseline; monitor without classifying it as a new spike.
+None requiring escalation.
 
 ### Additional Notes:
 
-- **Project Orbit Welcome Journey:** `LIVE_GLO_LFC_POWelcWiFiINN_20262974_20261216_A1` continued sending on 12/17: WFA **2,458** and WFB **2,542**, **5,000 total**, compared with 2,746 on 12/16. This is the second sending day and the baseline is still developing.
-- **UK Cobrand Day10:** `LIVE_GLO_LFC_UK_Cobrand_Day10_A1_20262554_20261026` resumed at **3,682 sends** after two days at 0 (12/15–12/16). Previous zero-send review cleared; root cause not confirmed.
-- **PreStay GE:** New message `GLO_PRE_PreStay_GE_20261216_LIVE` recorded **964** sends on 12/17; previous 21 days are zero. Track the new asset separately from the legacy GE message.
-- Anniversary 25YR Registration and Milestone Rewards Reminder 87 remain excluded from additional monitoring; Project Cupid remains excluded between weekly launches.
+- **Project Orbit Welcome Journey:** `LIVE_GLO_LFC_POWelcWiFiINN_20262974_20261216_A1` sent 2,458 WFA and 2,542 WFB (**5,000 total**) on 12/17, compared with 2,746 on 12/16.
+- **Project Orbit Benefits:** Include in monitoring; send counts by variant have not been provided or verified.
+
+| Project Orbit Benefits variant |
+| Variant | 12/18/2026 | 12/19/2026 | 12/20/2026 |
+|---|---:|---:|---:|
+| WFA | 2,714 | 2,709 | 2,286 |
+| WFB | 2,747 | 2,676 | 2,315 |
+| **Total** | **5,461** | **5,385** | **4,601** |
+
+- **UK Cobrand Day10:** Resumed sending with 3,682 after two consecutive zero days; zero-send review cleared.
+- **PreStay GE:** `GLO_PRE_PreStay_GE_20260401_LIVE` has a supplied SFMC query count of 62,713. The separate new message `GLO_PRE_PreStay_GE_20261216_LIVE` recorded 964 in the export. Confirm message-level mapping before combining these figures.
+- Anniversary 25YR Registration and Milestone Rewards Reminder 87 remain excluded from additional monitoring; Project Cupid is monitored around weekly executions.
 
 ### 12/18/2026
 
@@ -5152,3 +5159,19 @@ Note: The information below reflects activity reported for 12/17 and is based on
 
 - **Project Orbit Welcome Journey:** 5,000 sends on 12/17 (2,458 WFA / 2,542 WFB), up from 2,746 on its first sending day.
 - **UK Cobrand Day10:** Resumed sending with 3,682 after two consecutive zero days; zero-send review cleared.
+
+### 12/21/2026
+
+Note: The information below reflects activity reported for 12/18–12/20. The figures provided cover these three days; December 21 sends are not included.
+
+**Errors / Spikes / Drops / Zeros: None**
+
+**Additional Notes:**
+
+- **Project Orbit Benefits Journey:** Added to ESSR monitoring. The following sends were recorded by variant:
+
+| Variant | 12/18/2026 | 12/19/2026 | 12/20/2026 |
+|---|---:|---:|---:|
+| WFA | 2,714 | 2,709 | 2,286 |
+| WFB | 2,747 | 2,676 | 2,315 |
+| **Total** | **5,461** | **5,385** | **4,601** |
