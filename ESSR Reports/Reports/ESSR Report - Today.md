@@ -1,6 +1,6 @@
-**12/18/2026**
+**12/22/2026**
 
-Note: The information below reflects activity reported for 12/17 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 12/21 and is based on data from the previous reporting day.
 
 ### Data Team Known Issues (Expected 0 sends):
 
@@ -12,42 +12,42 @@ GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A2_20250415 (Expected behavior)
 
 ### Delays - Check using query (0 in the table):
 
-GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 5,852)  
-GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 6,604)  
-GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 152)  
-GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 11,333)  
-GLO_LFC_Nurture_Tier_Maintain (Real Number 112)  
-GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 9,745)  
-GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,642)  
-GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930 (Real Number 5,268)  
-PreStay_prod (`GLO_PRE_PreStay_GE_20260401_LIVE`) (Real Number 62,713)
+GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 5,659)  
+GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 5,683)  
+GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 178)  
+GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 11,206)  
+GLO_LFC_Nurture_Tier_Maintain (Real Number 971)  
+GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 8,726)  
+GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 2,885)  
+PreStay_prod (`GLO_PRE_PreStay_GE_20260401_LIVE`) (Real Number 68,204)
 
 ### 0s to Review:
 
-None remaining for PreStay GE after the supplied SFMC query correction. Message-level mapping to the new GE asset remains a separate verification item.
+None from the five stopped journeys listed below; their zero sends are explained by stopped status.
 
 ### Drops:
 
-- **PostStay Member (`GLO_POS_PostStay_Mbr_20260401_LIVE`):** 112,710 to 57,716 (-48.8%). Investigate send completeness or audience change.
-- **MCP Abandoned Cart:** Email 9,687 to 6,270 (-35.3%); Push 5,331 to 3,395 (-36.3%). Check audience and reporting completeness.
-- **Nurture Tier Maintain:** 598 to 112 (-81.3%). Monitor for persistence.
+- **Newly Elite Silver:** 3,155 to 1,527 sends (-51.6%). Review if the decline persists.
+- **MCP Abandoned Cart:** Email 9,288 to 6,200 (-33.2%); Push 5,367 to 3,091 (-42.4%). Review audience and reporting completeness.
 
 ### Spikes:
 
-None requiring escalation.
+No representative spike requiring escalation. Next Stay Campaign A completion volumes rose from 35 to 118 (10K) and 38 to 85 (20K), within historical low-volume fluctuations.
 
 ### Additional Notes:
 
-- **Project Orbit Welcome Journey:** `LIVE_GLO_LFC_POWelcWiFiINN_20262974_20261216_A1` sent 2,458 WFA and 2,542 WFB (**5,000 total**) on 12/17, compared with 2,746 on 12/16.
-- **Project Orbit Benefits:** Include in monitoring; send counts by variant have not been provided or verified.
+**Journey Retirement / Stopped Journeys**
 
-| Project Orbit Benefits variant |
-| Variant | 12/18/2026 | 12/19/2026 | 12/20/2026 |
-|---|---:|---:|---:|
-| WFA | 2,714 | 2,709 | 2,286 |
-| WFB | 2,747 | 2,676 | 2,315 |
-| **Total** | **5,461** | **5,385** | **4,601** |
+The following journeys have been stopped and will be removed from active ESSR monitoring:
 
-- **UK Cobrand Day10:** Resumed sending with 3,682 after two consecutive zero days; zero-send review cleared.
-- **PreStay GE:** `GLO_PRE_PreStay_GE_20260401_LIVE` has a supplied SFMC query count of 62,713. The separate new message `GLO_PRE_PreStay_GE_20261216_LIVE` recorded 964 in the export. Confirm message-level mapping before combining these figures.
-- Anniversary 25YR Registration and Milestone Rewards Reminder 87 remain excluded from additional monitoring; Project Cupid is monitored around weekly executions.
+- `Nearly_Elite_Diamond_Deployment_2026`
+- `Nearly_Elite_Gold_Deployment_2026`
+- `Nearly_Elite_Platinum_Deployment_2026`
+- `Nearly_Elite_Silver_Deployment_2026`
+- `GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930`
+
+**Project Orbit Earn & Redeem Journey:** Will be added to ESSR monitoring.
+
+**PreStay GE:** The supplied corrected count is 68,204 for `GLO_PRE_PreStay_GE_20260401_LIVE`. The export also lists the newer `GLO_PRE_PreStay_GE_20261216_LIVE` separately; message-level mapping remains to be confirmed.
+
+Anniversary 25YR Registration and Milestone Rewards Reminder 87 remain excluded from routine monitoring. Project Cupid is monitored around weekly executions.

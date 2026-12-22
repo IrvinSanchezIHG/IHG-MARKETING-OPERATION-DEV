@@ -1,15 +1,10 @@
-**12/21/2026**
+**12/22/2026**
 
-Note: The information below reflects activity reported for 12/18–12/20. The figures provided cover these three days; December 21 sends are not included.
+Note: The information below reflects activity reported for 12/21 and is based on data from the previous reporting day.
 
-**Errors / Spikes / Drops / Zeros: None**
+**Errors / Spikes / Drops / Zeros: None** 
 
 **Additional Notes:**
 
-- **Project Orbit Benefits Journey:** Added to ESSR monitoring. The following sends were recorded by variant:
-
-| Variant | 12/18/2026 | 12/19/2026 | 12/20/2026 |
-|---|---:|---:|---:|
-| WFA | 2,714 | 2,709 | 2,286 |
-| WFB | 2,747 | 2,676 | 2,315 |
-| **Total** | **5,461** | **5,385** | **4,601** |
+- **Journey Retirement:** The four Nearly Elite journeys (Diamond, Gold, Platinum, Silver) and `GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930` have been stopped and will be removed from active ESSR monitoring.
+- **Project Orbit Earn & Redeem Journey:** Will be added to ESSR monitoring.
