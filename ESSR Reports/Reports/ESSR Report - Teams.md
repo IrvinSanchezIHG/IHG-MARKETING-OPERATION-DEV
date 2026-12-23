@@ -1,10 +1,17 @@
-**12/22/2026**
+**12/23/2026**
 
-Note: The information below reflects activity reported for 12/21 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 12/22 and is based on data from the previous reporting day.
 
-**Errors / Spikes / Drops / Zeros: None** 
+**Errors / Drops / Spikes / Zeros:** None
 
 **Additional Notes:**
 
-- **Journey Retirement:** The four Nearly Elite journeys (Diamond, Gold, Platinum, Silver) and `GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930` have been stopped and will be removed from active ESSR monitoring.
-- **Project Orbit Earn & Redeem Journey:** Will be added to ESSR monitoring.
+- **Project Orbit Earn & Redeem Journey:** Added to the report. Sends:
+
+| Variant | 12/22/2026 |
+|---|---:|
+| WFA | 2,215 |
+| WFB | 2,300 |
+| **Total** | **4,515** |
+
+- **Project Cupid:** Weekly Email sends on 12/22 totaled 877 (318 K / 559 L).
