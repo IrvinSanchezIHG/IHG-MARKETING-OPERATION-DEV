@@ -126,7 +126,7 @@ from
     (
     
     SELECT
-    journey_name,
+    REPLACE(journey_name, '_ ', '_') AS journey_name,
     REPLACE(
         REPLACE(
             REPLACE(
@@ -565,11 +565,6 @@ WHERE
             ,'New_GLO_LFC_Milestone-Rewards_Redeemed_CSU'
             ,'New_GLO_LFC_Milestone-Rewards_Redeemed_FAB'
             ,'New_GLO_LFC_Milestone_Rewards_Cancelled_Journey'
-            ,'Nearly_Elite_Diamond_Deployment_2026'
-            ,'Nearly_Elite_Gold_Deployment_2026'
-            ,'Nearly_Elite_Platinum_Deployment_2026'
-            ,'Nearly_Elite_Silver_Deployment_2026'
-            ,'GLO_LFC_Q2MilestoneRewardsNearly_1386000_A1_20240930'     
             ,'GLO_LFC_Nurture_Tier_Maintain'
             ,'GLO_LFC_2ndStayOffer20kReg_Cyber5XAudience_1423351_A1_20260127'
             ,'GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210'
@@ -598,6 +593,12 @@ WHERE
             ,'LIVE_GLO_LFC_UK_Cobrand_Day40_A1_20262554_20261026'
             ,'GLO_LFC_PCSRP26K_20263006_20261201'
             ,'GLO_LFC_PCSRP26L_20263006_20261201'
+            ,'GLO_PTS_Project_Cupid_LikelyBad_Stay_20261201_PUSH'
+            ,'GLO_PTS_Project_Cupid_KnownBad_Stay_20261201_PUSH'
+            ,'GLO_PTS_Project_Cupid_ KnownBad_Stay_20261201_PUSH'
+            ,'LIVE_GLO_LFC_POWelcWiFiINN_20262974_20261216_A1'
+            ,'LIVE_GLO_LFC_POBenefitsWiFi_20262974_20261218_A1'
+            ,'LIVE_GLO_LFC_POEarnRedWiFi_20262974_20261222_A1'
         )
     ))
     
