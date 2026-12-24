@@ -1,57 +1,40 @@
-**12/23/2026**
+**12/24/2026**
 
-Note: The information below reflects activity reported for 12/22 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 12/23 and is based on data from the previous reporting day.
 
 ### Data Team Known Issues (Expected 0 sends):
 
-New_GLO_LFC_Milestone-Rewards_Expiration_ALM (Expected behavior)  
-MCP Abandoned Cart Omni-Channel GLO_REV_AbandonCart_A1_SubjectC (Expected behavior)  
-DigitalCheckIn_PROD (Previously confirmed by Kamaria; pause end date not yet verified)  
-NEW_GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A1_20250408 (Expected behavior)  
-GLO_LFC_2ndStayOffer10k20kReg_OTA_1423351_A2_20250415 (Expected behavior)
+- First Stay Offer Booking USEN Push and Second Stay Offer Booking Japan Push: historically near-zero/intermittent activity.
+- Project Cupid: Email and Push zeros between scheduled weekly executions are expected.
+- The five previously confirmed stopped journeys remain retired from active monitoring.
 
 ### Delays - Check using query (0 in the table):
 
-GLO_LFC_Campaign_A_NextStay_10K_20K_Comp_20262649_20260527 - GLO_LFC_NextStay20KComp_20262649_20260527_ (Real Number 1)  
-GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 5,131)  
-GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 5,756)  
-GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 172)  
-GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 10,823)  
-GLO_LFC_Nurture_Tier_Maintain (Real Number 715)  
-GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 9,758)  
-GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 3,200)
+- GLO_LFC_Educate_Evergreen App - A1 - Announcement - Launch (Real Number 5,174)
+- GLO_LFC_Educate_Evergreen App - A2 - Announcement - Reminder (Real Number 5,251)
+- GLO_LFC_Educate_Evergreen App - B1 - Booking Reminder (Real Number 131)
+- GLO_LFC_Lifecycle_Redeemed_Reward_Night_20260210 (Real Number 11,418)
+- GLO_LFC_Nurture_Tier_Maintain (Real Number 398)
+- GLO_LFC_Q2MilestoneRewardsEducation_1386000_A1_20240930 (Real Number 10,341)
+- GLO_LFC_Q2MilestoneRewardsHighlight_1386000_A1_20240930 (Real Number 3,389)
 
 ### 0s to Review:
 
-- **GLO_LFC_Campaign_C_NextStay10k_20k_RegRem_20262649_20260521** - GLO_LFC_NextStay[Consolidated]RegRemC_20262649_20260720_ - Recorded 0 sends after 17,623 on 12/21; its 21-day range was 16,455 to 21,574. It is not in the delay query results. Source DE and schedule verification pending. Is this expected?
-- **PreStay_prod - GLO_PRE_PreStay_GE_20260401_LIVE** - Recorded 0 sends for six consecutive days (12/17-12/22), after 1,403 on 12/16. The new message `GLO_PRE_PreStay_GE_20261216_LIVE` began sending on 12/17 (463 on 12/22), which suggests the legacy message was replaced. Please confirm the legacy message can be retired from ESSR.
+- **Next Stay Campaign C Registration Reminder** (`GLO_LFC_Campaign_C_NextStay10k_20k_RegRem_20262649_20260521`): Two consecutive zero days (12/22–12/23) after 17,623 on 12/21, despite a preceding nonzero daily pattern. Not covered by the seven supplied corrections. Confirm journey schedule, source DE and send logs.
 
 ### Drops:
 
-<br>
+- **Newly Elite Gold:** 1,391 to 821 (-41.0%); below the previous 21-day minimum of 1,007. Check eligibility/audience changes.
+- **Newly Elite Silver:** 2,369 to 1,393 (-41.2%); below the previous 21-day minimum of 1,607. Review alongside Gold.
+- **Milestone Rewards Choice Confirmation:** 6,491 to 3,950 (-39.1%); below prior 21-day minimum of 5,653. Verify eligible member activity.
+- **Milestone Rewards Redeemed FAB:** 791 to 508 (-35.8%); below prior 21-day minimum of 680. Monitor eligibility-driven volume.
 
 ### Spikes:
 
-- **GLO_LFC_1stStayOfferReg_1486100_A1_20250331** - GLO_LFC_1stStayOfferReg_1486100_A1_20250331 - Spike from 10,494 to 16,368 (56% increase). The current value is 22% above the previous 21-day maximum of 13,418. Is this expected?
+- **Newly Elite Platinum:** 1,268 to 3,736 (+194.6%); approximately twice the prior 21-day maximum (1,870). Investigate audience batch or eligibility change.
 
 ### Additional Notes:
 
-**Project Orbit Earn & Redeem Journey:** Added to ESSR monitoring (`LIVE_GLO_LFC_POEarnRedWiFi_20262974_20261222_A1`). First sends were recorded on 12/22:
-
-| Variant | 12/22/2026 |
-|---|---:|
-| WFA | 2,215 |
-| WFB | 2,300 |
-| **Total** | **4,515** |
-
-**Project Cupid (weekly Tuesday launch):** Email sends were recorded on 12/22.
-
-| Journey Name | 12/22 | 12/15 | 12/08 | 12/01 |
-|---|---:|---:|---:|---:|
-| `GLO_LFC_PCSRP26K_20263006_20261201` | 318 | 303 | 339 | 358 |
-| `GLO_LFC_PCSRP26L_20263006_20261201` | 559 | 534 | 507 | 671 |
-| **Total** | **877** | **837** | **846** | **1,029** |
-
-Push sends were last recorded on 12/18 (110 Known Bad / 193 Likely Bad). The 0s on 12/22 are between Push executions.
-
-**MCP Abandoned Cart:** The 12/22 values (Email 6,099 and Push 3,213) are lower than recent days. Previous reports showed the same pattern, and those values were later revised upward (for example, the 12/21 Email value was reported as 6,200 and now shows 9,380). This looks like a late refresh. It is not reported as a drop, and a query verification is recommended.
+- **MCP Abandoned Cart:** Email 9,154 to 6,022 (-34.2%), Push 5,146 to 3,231 (-37.2%). Similar low first-day counts have previously been revised upward; validate reporting completeness before escalating as genuine drops.
+- **PreStay GE:** The prior legacy GE asset is no longer part of this extract. The newer `GLO_PRE_PreStay_GE_20261216_LIVE` recorded 1,082 sends, up from 463; no legacy zero needs to be added without fresh evidence.
+- Anniversary 25YR and Milestone Rewards Reminder 87 remain excluded from additional routine monitoring.

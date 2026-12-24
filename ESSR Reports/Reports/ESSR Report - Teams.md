@@ -1,17 +1,5 @@
-**12/23/2026**
+**12/24/2026**
 
-Note: The information below reflects activity reported for 12/22 and is based on data from the previous reporting day.
+Note: The information below reflects activity reported for 12/23 and is based on data from the previous reporting day.
 
-**Errors / Drops / Spikes / Zeros:** None
-
-**Additional Notes:**
-
-- **Project Orbit Earn & Redeem Journey:** Added to the report. Sends:
-
-| Variant | 12/22/2026 |
-|---|---:|
-| WFA | 2,215 |
-| WFB | 2,300 |
-| **Total** | **4,515** |
-
-- **Project Cupid:** Weekly Email sends on 12/22 totaled 877 (318 K / 559 L).
+**Errors / Zeros / Drops / Spikes:** Next Stay Campaign C Registration Reminder recorded 0 sends on 12/22 and 12/23; confirm schedule and source DE.
