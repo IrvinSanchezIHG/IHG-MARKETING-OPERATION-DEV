@@ -1,11 +1,13 @@
-**12/28/2026**
+**12/29/2026**
 
-Note: The information below reflects activity reported for **12/24 – 12/27**.
+Note: The information below reflects activity reported for **12/25**
 
 **Errors / Drops / Spikes:** None
 
-**0s to Review:** **Next Stay Campaign C Registration Reminder** had 0 sends on **12/24–12/27**. Its source DE has **0 records**, even though the journey end date is January 15.
+**0s to Review:**
+
+- **Next Stay Campaign C Registration Reminder:** Continue with 0 sends from and 0 records in its source DE
 
 **Additional Notes:**
 
-- **Project Cupid Push:** Source DEs contain members, but every contact passed as **“previously contacted”** due to **no re-entry** configuration, consequently 0 sends were recorded during 12/24–12/27.
+- **Project Cupid Push:** 283 sends on 12/28 (**62 Known Bad / 221 Likely Bad**)
