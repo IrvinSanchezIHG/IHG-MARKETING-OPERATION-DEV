@@ -1,13 +1,11 @@
-**12/29/2026**
+**12/30/2026**
 
-Note: The information below reflects activity reported for **12/25**
+Note: The information below reflects activity reported for **12/29**.
 
-**Errors / Drops / Spikes:** None
-
-**0s to Review:**
-
-- **Next Stay Campaign C Registration Reminder:** Continue with 0 sends from and 0 records in its source DE
+**Errors / Drops / Spikes / Zeros:** None
 
 **Additional Notes:**
 
-- **Project Cupid Push:** 283 sends on 12/28 (**62 Known Bad / 221 Likely Bad**)
+- **Project Orbit Brand Property Inspiration:** `POBrandInspWiFi` is being added to ESSR and the WFA/WFB random sends follows:
+- **Project Cupid Email**: The weekly execution on 12/29 recorded 937 sends (341 Known Bad / 596 Likely Bad)
+

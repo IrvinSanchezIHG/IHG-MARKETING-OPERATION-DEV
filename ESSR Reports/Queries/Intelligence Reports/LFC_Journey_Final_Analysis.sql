@@ -120,7 +120,7 @@ CASE WHEN x.Day_14 > 0 and (x.Day_7 - x.Day_14) / (x.Day_14 *  100.00) > 0.0025 
 from
 (
     SELECT
-    w.journey_name,w.push_send_name,w.email_name,w.channel,
+    w.journey_name,w.push_send_name,CASE WHEN w.journey_name = 'PreStay_prod' AND w.channel = 'Email' AND w.email_name = 'GLO_PRE_PreStay_GE_20260401_LIVE' THEN 'GLO_PRE_PreStay_GE_20261216_LIVE' ELSE w.email_name END AS email_name,w.channel,
     SUM(Day_1) as Day_1,SUM(Day_2) as Day_2,SUM(Day_3) as Day_3,SUM(Day_4) as Day_4,SUM(Day_5) as Day_5,SUM(Day_6) as Day_6,SUM(Day_7) as Day_7,SUM(Day_8) as Day_8,SUM(Day_9) as Day_9,SUM(Day_10) as Day_10,SUM(Day_11) as Day_11,SUM(Day_12) as Day_12,SUM(Day_13) as Day_13,SUM(Day_14) as Day_14,SUM(Day_15) as Day_15,SUM(Day_16) as Day_16,SUM(Day_17) as Day_17,SUM(Day_18) as Day_18,SUM(Day_19) as Day_19,SUM(Day_20) as Day_20,SUM(Day_21) as Day_21,SUM(Day_22) as Day_22
     FROM
     (
@@ -577,7 +577,6 @@ WHERE
             ,'GLO_LFC_PtsReinstateL25_20262787_20260618'
             ,'GLO_LFC_PtsReinstateM25_20262787_20260618'
             ,'GLO_LFC_Campaign_C_NextStay_10k_20k_Bkg_20262649_20260613'
-            ,'GLO_LFC_Campaign_C_NextStay10k_20k_RegRem_20262649_20260521'
             ,'DC_FINAL_IHG_RS_LFC_NEWLY_ELITE_SILVER'
             ,'DigitalCheckIn_PROD'
             ,'DC_FINAL_IHG_RS_LFC_NEWLY_ELITE_GOLD'
@@ -599,6 +598,7 @@ WHERE
             ,'LIVE_GLO_LFC_POWelcWiFiINN_20262974_20261216_A1'
             ,'LIVE_GLO_LFC_POBenefitsWiFi_20262974_20261218_A1'
             ,'LIVE_GLO_LFC_POEarnRedWiFi_20262974_20261222_A1'
+            ,'LIVE_GLO_LFC_POBrandInsWiFi_20262974_20261229_A1'
         )
     ))
     
@@ -610,7 +610,7 @@ GROUP BY
     GROUP BY
     w.journey_name,
     w.push_send_name,
-    w.email_name,
+    CASE WHEN w.journey_name = 'PreStay_prod' AND w.channel = 'Email' AND w.email_name = 'GLO_PRE_PreStay_GE_20260401_LIVE' THEN 'GLO_PRE_PreStay_GE_20261216_LIVE' ELSE w.email_name END,
     w.channel
     ) x 
     ) y WHERE y.Include = 'Y'
